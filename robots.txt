@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mbwraps.com/sitemap.xml
